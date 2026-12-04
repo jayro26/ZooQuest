@@ -131,3 +131,9 @@ java main.ZooQuest
   <strong>Team Name:</strong> cup of code<br>
   <strong>Section in OOP 101:</strong>  CS 2101
 </p>
+
+## ✨ Acknowledgement
+
+To our OOP instructor **Ma'am Fatima Marie P. Agadon**, thank you for giving us a chance to pursue and create this project; it means the world to us. We hope that this project will continue in the future to provide better updates, improve the user interface, and incorporate additional concepts that we will learn. 
+
+THANK YOU PO!! :)
